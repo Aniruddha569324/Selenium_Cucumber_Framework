@@ -1,0 +1,6 @@
+2026-01-14 15:13:36 [TestNG-PoolService-2] INFO  LaunchApplication - Navigated to login page
+2026-01-14 15:13:36 [TestNG-PoolService-1] INFO  LaunchApplication - Navigated to login page
+2026-01-14 15:13:38 [TestNG-PoolService-1] INFO  LaunchApplication - Enter user name
+2026-01-14 15:13:38 [TestNG-PoolService-1] INFO  LaunchApplication - Enter password
+2026-01-14 15:13:39 [TestNG-PoolService-2] INFO  LaunchApplication - Clicked on login button
+2026-01-14 15:13:39 [TestNG-PoolService-1] INFO  LaunchApplication - Clicked on login button

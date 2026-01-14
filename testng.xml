@@ -1,0 +1,8 @@
+<suite name="Parallel Cross Browser Suite"  parallel="tests" data-provider-thread-count="${threadCount}">
+    <test name="Chrome">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="runner.TestRunner"/>
+        </classes>
+    </test>
+</suite>
